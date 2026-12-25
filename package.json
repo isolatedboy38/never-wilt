@@ -1,0 +1,16 @@
+{
+  "name": "never-wilt",
+  "version": "1.0.0",
+  "description": "A garden of flowers that turns into someone you love. three.js, your photo, 18 seconds.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node tools/server.mjs",
+    "video": "node tools/record.mjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "playwright-core": "^1.66.1"
+  }
+}
